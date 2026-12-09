@@ -1,24 +1,24 @@
 ### Prueba en simulacion — Fibonacci 1m con confirmacion (sin ordenes)
 
-- Datos de Capital.com: 11,984 velas 1m, 25/11 05:29 → 08/12 22:53 (hora El Salvador), 12 dias de mercado, 6 huecos de datos.
-- Spread real: mediana $0.50, percentil 90 $0.75, 24 % del tiempo mayor a $0,50.
+- Datos de Capital.com: 12,974 velas 1m, 25/11 05:29 → 09/12 15:23 (hora El Salvador), 13 dias de mercado, 6 huecos de datos.
+- Spread real: mediana $0.50, percentil 90 $0.75, 23 % del tiempo mayor a $0,50.
 
 | Variante | Ops | Ops/dia | Acierto | $/oz por op (IC 95 %) | En R | PF | $10 al 5 % (1:200) | $10 al 5 % (1:20) |
 |---|---|---|---|---|---|---|---|---|
-| Sin filtro de spread | 32 | 2.7 | 31 % | +0.71 (-0.97 a +2.46) | +0.28R | 1.41 | $13.52 (caida 42 %) | $11.06 |
-| Solo si spread ≤ $0,50 | 24 | 2.0 | 38 % | +1.34 (-0.69 a +3.40) | +0.53R | 1.86 | $16.50 (caida 22 %) | $11.66 |
+| Sin filtro de spread | 38 | 2.9 | 32 % | +0.68 (-0.83 a +2.23) | +0.27R | 1.40 | $14.07 (caida 42 %) | $11.21 |
+| Solo si spread ≤ $0,50 | 30 | 2.3 | 37 % | +1.17 (-0.53 a +3.01) | +0.47R | 1.74 | $17.14 (caida 23 %) | $11.77 |
 
-**Veredicto:** faltan datos (24 de 100 operaciones). Backtest de referencia: ~3.5 ops/dia, acierto ~31 %, ~+0.5R por operacion.
+**Veredicto:** faltan datos (30 de 100 operaciones). Backtest de referencia: ~3.5 ops/dia, acierto ~31 %, ~+0.5R por operacion.
 
 Ultimas operaciones simuladas (hora El Salvador):
 
 | Entrada | Lado | Precio | Salida | Motivo | $/oz | Spread |
 |---|---|---|---|---|---|---|
+| 09/12 12:44 | COMPRA | 3,777.94 | 3,783.71 | objetivo | +5.77 | 0.50 |
+| 09/12 08:39 | COMPRA | 3,787.52 | 3,785.02 | stop | -2.50 | 0.50 |
+| 09/12 07:58 | COMPRA | 3,779.91 | 3,787.11 | objetivo | +7.20 | 0.50 |
+| 09/12 07:29 | COMPRA | 3,777.23 | 3,774.73 | stop | -2.50 | 0.50 |
+| 09/12 05:24 | COMPRA | 3,779.76 | 3,777.26 | stop | -2.50 | 0.50 |
+| 09/12 04:18 | COMPRA | 3,784.48 | 3,781.98 | stop | -2.50 | 0.50 |
 | 04/12 09:08 | COMPRA | 3,721.92 | 3,719.42 | stop | -2.50 | 0.50 |
 | 04/12 06:56 | VENTA | 3,650.69 | 3,639.85 | objetivo | +10.84 | 0.50 |
-| 04/12 03:40 | VENTA | 3,638.56 | 3,641.06 | stop | -2.50 | 0.50 |
-| 03/12 14:03 | COMPRA | 3,761.76 | 3,759.26 | stop | -2.50 | 0.50 |
-| 02/12 21:32 | COMPRA | 3,668.53 | 3,666.03 | stop | -2.50 | 0.50 |
-| 02/12 14:51 | COMPRA | 3,667.33 | 3,664.83 | stop | -2.50 | 0.50 |
-| 02/12 12:30 | COMPRA | 3,652.93 | 3,658.46 | objetivo | +5.53 | 0.50 |
-| 02/12 10:31 | COMPRA | 3,646.63 | 3,644.13 | stop | -2.50 | 0.50 |
