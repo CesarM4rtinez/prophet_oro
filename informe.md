@@ -1,12 +1,12 @@
 ### Prueba en simulacion — Fibonacci 1m con confirmacion (sin ordenes)
 
-- Datos de Capital.com: 25,221 velas 1m, 25/11 05:29 → 22/12 20:36 (hora El Salvador), 24 dias de mercado, 9 huecos de datos.
+- Datos de Capital.com: 25,763 velas 1m, 25/11 05:29 → 23/12 05:38 (hora El Salvador), 25 dias de mercado, 9 huecos de datos.
 - Spread real: mediana $0.50, percentil 90 $0.75, 22 % del tiempo mayor a $0,50.
 
 | Variante | Ops | Ops/dia | Acierto | $/oz por op (IC 95 %) | En R | PF | $10 al 5 % (1:200) | $10 al 5 % (1:20) |
 |---|---|---|---|---|---|---|---|---|
-| Sin filtro de spread | 64 | 2.7 | 27 % | +0.20 (-0.88 a +1.39) | +0.08R | 1.11 | $10.05 (caida 45 %) | $10.32 |
-| Solo si spread ≤ $0,50 | 50 | 2.1 | 32 % | +0.70 (-0.54 a +2.06) | +0.28R | 1.41 | $15.82 (caida 30 %) | $11.75 |
+| Sin filtro de spread | 64 | 2.6 | 27 % | +0.20 (-0.88 a +1.39) | +0.08R | 1.11 | $10.05 (caida 45 %) | $10.32 |
+| Solo si spread ≤ $0,50 | 50 | 2.0 | 32 % | +0.70 (-0.54 a +2.06) | +0.28R | 1.41 | $15.82 (caida 30 %) | $11.75 |
 
 **Veredicto:** faltan datos (50 de 100 operaciones). Backtest de referencia: ~3.5 ops/dia, acierto ~31 %, ~+0.5R por operacion.
 
